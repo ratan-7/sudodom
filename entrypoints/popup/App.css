@@ -1,0 +1,28 @@
+.popup {
+  width: 280px;
+  padding: 24px;
+}
+
+.popup h1 {
+  margin: 0;
+  color: #4ade80;
+  font-size: 28px;
+}
+
+.popup header p {
+  color: #a1a1aa;
+}
+
+.popup section {
+  padding: 16px 0;
+  line-height: 1.6;
+}
+
+.popup footer {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #333;
+  padding-top: 12px;
+  font-size: 12px;
+  color: #a1a1aa;
+}
